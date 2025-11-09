@@ -1,0 +1,76 @@
+{
+  "twoItemsTest": [
+    {
+      "values": [2, 1]
+    },
+    {
+      "values": [5, 3]
+    },
+    {
+      "values": [8, 4]
+    },
+    {
+      "values": [9, 1]
+    },
+    {
+      "values": [0, 8]
+    }
+  ],
+  "multipleItemsTest": [
+    {
+      "values": [5, 3, 1]
+    },
+    {
+      "values": [9, 5, 1]
+    },
+    {
+      "values": [7, 3, 5]
+    },
+    {
+      "values": [5, 5, 1]
+    },
+    {
+      "values": [9, 7, 5, 3, 1]
+    },
+    {
+      "values": [5, 9, 1, 7, 3]
+    },
+    {
+      "values": [8, 6, 4, 2, 0]
+    }
+  ],
+  "operationOrderTest": [
+    {
+      "values": [2, 1],
+      "left": 0,
+      "right": 1,
+      "operations": [
+        "R0",
+        "R1",
+        "R1",
+        "W0=1",
+        "W1=2"
+      ]
+    },
+    {
+      "values": [5, 3, 1],
+      "left": 0,
+      "right": 2,
+      "operations": [
+        "R1",
+        "R2",
+        "R2",
+        "W1=1",
+        "W2=3",
+        "R0",
+        "R1",
+        "R1",
+        "W0=1",
+        "R2",
+        "R2",
+        "W1=3",
+        "W2=5"
+      ]
+    }
+  ]
+}
